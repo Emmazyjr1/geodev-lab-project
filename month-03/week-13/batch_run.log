@@ -1,0 +1,28 @@
+2026-11-27 23:56:19,298 ERROR Failed on akinyele.csv: name 'csv_to_points' is not defined
+2026-11-27 23:56:19,299 ERROR Failed on egbeda.csv: name 'csv_to_points' is not defined
+2026-11-27 23:56:19,300 ERROR Failed on ibadan_north.csv: name 'csv_to_points' is not defined
+2026-11-27 23:56:19,302 ERROR Failed on ibadan_north_east.csv: name 'csv_to_points' is not defined
+2026-11-27 23:56:19,303 ERROR Failed on ibadan_south_west.csv: name 'csv_to_points' is not defined
+2026-11-27 23:56:19,304 ERROR Failed on ido.csv: name 'csv_to_points' is not defined
+2026-11-27 23:56:19,358 INFO Finished 6 files in 0 seconds
+2026-11-28 00:07:11,165 INFO Converted akinyele.csv: 29 points
+2026-11-28 00:07:11,205 ERROR Failed on egbeda.csv: missing columns: ['latitude', 'longitude']
+2026-11-28 00:07:11,339 INFO Converted ibadan_north.csv: 28 points
+2026-11-28 00:07:11,441 INFO Converted ibadan_north_east.csv: 21 points
+2026-11-28 00:07:11,624 INFO Converted ibadan_south_west.csv: 17 points
+2026-11-28 00:07:11,808 INFO Converted ido.csv: 10 points
+2026-11-28 00:07:11,871 INFO Finished 6 files in 8 seconds
+2026-11-28 00:49:07,821 INFO Skipping akinyele.csv, output already exists
+2026-11-28 00:49:07,905 ERROR Failed on egbeda.csv: missing columns: ['latitude', 'longitude']
+2026-11-28 00:49:08,096 INFO Skipping ibadan_north.csv, output already exists
+2026-11-28 00:49:08,153 INFO Skipping ibadan_north_east.csv, output already exists
+2026-11-28 00:49:08,158 INFO Skipping ibadan_south_west.csv, output already exists
+2026-11-28 00:49:08,170 INFO Skipping ido.csv, output already exists
+2026-11-28 00:49:08,629 INFO Finished 6 files in 1 seconds
+2026-11-28 21:07:03,726 INFO Skipping akinyele.csv, output already exists
+2026-11-28 21:07:04,721 INFO Converted egbeda.csv: 15 points
+2026-11-28 21:07:04,722 INFO Skipping ibadan_north.csv, output already exists
+2026-11-28 21:07:04,724 INFO Skipping ibadan_north_east.csv, output already exists
+2026-11-28 21:07:04,725 INFO Skipping ibadan_south_west.csv, output already exists
+2026-11-28 21:07:04,729 INFO Skipping ido.csv, output already exists
+2026-11-28 21:07:04,751 INFO Finished 6 files in 1 seconds
