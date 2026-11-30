@@ -1,0 +1,32 @@
+2026-11-30 00:35:27,196 - INFO - Batch processing started
+2026-11-30 00:35:27,392 - ERROR - Facility counting failed: Command '['C:\\Users\\Administrator\\Documents\\Emmazyjr\\geodev-lab-project\\.venv\\Scripts\\python.exe', 'C:\\Users\\Administrator\\Documents\\Emmazyjr\\geodev-lab-project\\month-03\\week-13\\my_count.py']' returned non-zero exit status 2.
+2026-11-30 00:35:27,431 - INFO - Summary CSV saved successfully
+2026-11-30 00:35:27,432 - INFO - Batch processing completed
+2026-11-30 00:36:59,523 - INFO - Batch processing started
+2026-11-30 00:36:59,713 - ERROR - Facility counting failed: Command '['C:\\Users\\Administrator\\Documents\\Emmazyjr\\geodev-lab-project\\.venv\\Scripts\\python.exe', 'C:\\Users\\Administrator\\Documents\\Emmazyjr\\geodev-lab-project\\month-03\\week-13\\my_count.py']' returned non-zero exit status 2.
+2026-11-30 00:36:59,745 - INFO - Summary CSV saved successfully
+2026-11-30 00:36:59,746 - INFO - Batch processing completed
+2026-11-30 00:54:53,181 - INFO - Batch processing started
+2026-11-30 00:54:56,358 - ERROR - Facility counting failed: Command '['C:\\Users\\Administrator\\Documents\\Emmazyjr\\geodev-lab-project\\.venv\\Scripts\\python.exe', 'C:\\Users\\Administrator\\Documents\\Emmazyjr\\geodev-lab-project\\month-03\\week-11\\my_count.py']' returned non-zero exit status 1.
+2026-11-30 00:54:56,381 - INFO - Summary CSV saved successfully
+2026-11-30 00:54:56,382 - INFO - Batch processing completed
+2026-11-30 01:13:23,202 - INFO - Batch processing started
+2026-11-30 01:13:25,842 - ERROR - Facility counting failed: Command '['C:\\Users\\Administrator\\Documents\\Emmazyjr\\geodev-lab-project\\.venv\\Scripts\\python.exe', 'C:\\Users\\Administrator\\Documents\\Emmazyjr\\geodev-lab-project\\month-03\\week-11\\my_count.py']' returned non-zero exit status 1.
+2026-11-30 01:13:25,867 - INFO - Summary CSV saved successfully
+2026-11-30 01:13:25,868 - INFO - Batch processing completed
+2026-11-30 01:19:25,340 - INFO - Batch processing started
+2026-11-30 01:19:25,348 - ERROR - Facility counting failed: name 'PROJECT_DIR' is not defined
+2026-11-30 01:19:25,415 - INFO - Summary CSV saved successfully
+2026-11-30 01:19:25,416 - INFO - Batch processing completed
+2026-11-30 10:17:43,456 - INFO - Batch processing started
+2026-11-30 10:17:43,461 - ERROR - Facility counting failed: Grid script not found: C:\Users\Administrator\Documents\Emmazyjr\geodev-lab-project\month-03\week-13\month-03\week-11\my_count.py
+2026-11-30 10:25:57,579 - INFO - Batch processing started
+2026-11-30 10:25:57,581 - ERROR - Facility counting failed: Grid script not found: C:\Users\Administrator\Documents\Emmazyjr\geodev-lab-project\month-03\week-13\month-03\week-11\my_count.py
+2026-11-30 10:29:52,439 - INFO - Batch processing started
+2026-11-30 10:29:54,503 - ERROR - Facility counting failed: Grid script failed with exit code 1
+2026-11-30 10:29:54,547 - INFO - Summary CSV saved successfully
+2026-11-30 10:29:54,548 - INFO - Batch processing completed
+2026-11-30 10:45:38,836 - INFO - Batch processing started
+2026-11-30 10:45:46,850 - INFO - Health facility counting completed
+2026-11-30 10:45:46,875 - INFO - Summary CSV saved successfully
+2026-11-30 10:45:46,879 - INFO - Batch processing completed
