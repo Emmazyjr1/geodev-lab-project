@@ -16,7 +16,7 @@ roads = gpd.read_file(roads_path, layer="Osogbo_Road_Lines")
 # Reproject to UTM Zone 31N for metre-based buffering
 roads = roads.to_crs("EPSG:32631")
 
-# Create 100-metre buffers
+# Create 500-metre buffers
 roads["geometry"] = roads.geometry.buffer(500)
 
 def calculate_mean(raster_path, geometries):
