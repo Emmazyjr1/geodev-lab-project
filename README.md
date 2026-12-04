@@ -27,6 +27,7 @@ GIS spatial accessibility analysis of health facilities, road networks coverage 
 ├── week-10
 ├── week-11
 ├── Week-12
+├── Week-13
 
 ├── screenshots/
 │   └── Week5.png
@@ -163,6 +164,18 @@ road_zonal_statistics.csv, containing mean elevation and NDVI values for the roa
 **Results:**
 - Saves the map as ndvi_map.png in [month-03](month-03/week-12/).
 
+
+- [x] **Week 13, Batch processing and automation** [week-13 files](month-03/week-13)
+## week-13-my_notes
+[`my_batch.py`](month-03/week-13/my_batch.py) was used for Vector data reprojection, NDVI calculation from Landsat satellite imagery, and Health facility spatial analysis using existing my_count.py script
+
+**Results:**
+- Reprojected vector files: GeoPackages saved in data/processed/reprojected/ using EPSG:32631, 
+- NDVI raster files: Calculated NDVI maps saved as GeoTIFFs in data/processed/ndvi/.
+- Health facility count: Road buffer layer with a facility_count column, saved as Osogbo_Road_Facility_Count.gpkg by your my_count.py script.
+- Summary report: my_batch_summary.csv, recording each operation and its success or failure.
+- Log file: my_batch_run.log, recording processing activities and errorsin [week-13 files](month-03/week-13).
+- 
 ---
 
 
