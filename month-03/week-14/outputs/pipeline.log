@@ -1,7 +1,7 @@
-2026-12-04 22:24:10,697 INFO Loaded 12 wards, 41 facilities, 12 population rows
-2026-12-04 22:24:10,771 INFO Reprojected everything to EPSG:32631
-2026-12-04 22:24:11,700 INFO Analysis complete
-2026-12-04 22:24:11,714 INFO Check passed: all 41 facilities counted once
-2026-12-04 22:24:11,717 INFO Check passed: every percentage is between 0 and 100
-2026-12-04 22:24:15,242 INFO Wrote outputs to month-03\week-14\outputs
-2026-12-04 22:24:15,246 INFO Pipeline finished in 5.4 seconds
+2026-12-05 09:51:33,522 INFO Loaded 3747 roads and 41 facilities
+2026-12-05 09:51:33,560 INFO Reprojected everything to EPSG:32631
+2026-12-05 09:51:39,240 INFO Analysis complete
+2026-12-05 09:51:39,241 WARNING Some road features have zero or negative length
+2026-12-05 09:51:39,242 INFO Check passed: every percentage is between 0 and 100
+2026-12-05 09:51:41,975 INFO Wrote outputs to month-03\week-14\outputs
+2026-12-05 09:51:41,976 INFO Pipeline finished in 9.2 seconds
