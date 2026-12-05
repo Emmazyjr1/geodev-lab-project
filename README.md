@@ -174,8 +174,40 @@ road_zonal_statistics.csv, containing mean elevation and NDVI values for the roa
 - NDVI raster files: Calculated NDVI maps saved as GeoTIFFs in data/processed/ndvi/.
 - Health facility count: Road buffer layer with a facility_count column, saved as Osogbo_Road_Facility_Count.gpkg by your my_count.py script.
 - Summary report: my_batch_summary.csv, recording each operation and its success or failure.
-- Log file: my_batch_run.log, recording processing activities and errorsin [week-13 files](month-03/week-13).
-- 
+- Log file: my_batch_run.log, recording processing activities and errors in [week-13 files](month-03/week-13).
+
+## week-14-my_notes
+[`road_tools.py`](month-03/week-13/road_tools.py) contains reusable functions for loading, preparing, and analysing road, health facility, raster data and help automate road network analysis and health facility accessibility assessment.
+
+**Results:**
+- load_layer() – Loads road data from a vector file.
+- load_points_from_csv() – Loads health facility coordinates from a CSV.
+- prepare() – Reprojects data and fixes invalid geometries.
+- add_length_km() – Calculates road lengths in kilometres.
+- nearest_facility_km() – Calculates the distance from each road to its nearest health facility.
+- facilities_within_buffer() – Counts health facilities within a specified distance of each road.
+- percent_road_beyond() – Calculates the percentage of roads outside the health facility coverage area.
+- road_raster_mean() – Calculates average raster values along roads, such as elevation or NDVI.
+- clean_name() – Standardises text by removing extra spaces and converting it to uppercase.
+
+[`my_pipeline.py`](month-03/week-13/my_pipeline.py) automates the complete road and health facility accessibility analysis by loading the data, reprojecting it, calculating road lengths and facility distances, analysing 2 km coverage, extracting elevation and NDVI values, validating results, and exporting the final GeoPackage, CSV, map, and log files.
+
+**Results:**
+- Roads loaded      3,747
+- Health facilities loaded	41
+- CRS	EPSG:32631
+- Analysis	Completed
+- Road length check	Warning (Empty geometries, Invalid or degenerate line geometries, Road features containing only one coordinate, Duplicate coordinates forming zero-length lines)
+- Accessibility percentage check	Passed
+- Output export	Successful
+- Execution time	9.2 seconds
+
+## Weekly work
+- [Week 10](month-03/week-10/) GeoPandas
+- [Week 11](month-03/week-11/) CRS and spatial operations
+- [Week 12](month-03week-12/) Rasters
+- [Week 13](month-03/week-13/) Batch processing
+- [Week 14](month-03/week-14/) Pipeline
 ---
 
 
