@@ -15,9 +15,9 @@ The pipeline runs across five stages to ingest, standardize, analyze, and summar
 
 ## How to run it
 1. Clone the repository and run `uv sync` to install the environment
-2. Put the input files in place (see `data-notes.md` [data_notes](Month1/) for sources)
+2. Put the input files in place (see `data-notes.md` [data_notes](data/raw/) for sources)
 3. From the repository root: `uv run month-03/week-14/my_pipeline.py`
-4. Check the `month-03/week-14/outputs/` [week-14](month-03/week-14)folder for the generated CSV, GeoPackage, map and pipeline log.
+4. Check the `month-03/week-14/outputs/` [week-14](month-03/week-14) folder for the generated CSV, GeoPackage, map and pipeline log.
 
 ## Inputs
 | File | Source | Notes |
@@ -43,7 +43,6 @@ The analysis processed 3,747 road features and 41 health facilities across Osogb
 **Spatial and temporal data accuracy:** Road networks and health facility locations may contain missing, outdated or inaccurate information.
 **Road coverage:** Proximity to a road does not necessarily mean easy access, as road conditions and connectivity may affect movement.
 **Population data:** Population exposure and ward-level population estimates were not included because the analysis focused only on roads and health facilities.
-
 
 ## Weekly work
 - [Week 10](month-03/week-10/) GeoPandas
