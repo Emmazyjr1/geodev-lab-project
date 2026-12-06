@@ -15,7 +15,7 @@ The pipeline runs across five stages to ingest, standardize, analyze, and summar
 
 ## How to run it
 1. Clone the repository and run `uv sync` to install the environment
-2. Put the input files in place (see `data-notes.md` [data_notes](02-data-notes.md) for sources)
+2. Put the input files in place (see `data-notes.md` in Month-1 for sources)
 3. From the repository root: `uv run month-03/week-14/my_pipeline.py`
 4. Check the `month-03/week-14/outputs/` [week-14](week-14/) folder for the generated CSV, GeoPackage, map and pipeline log.
 
@@ -31,7 +31,6 @@ The pipeline runs across five stages to ingest, standardize, analyze, and summar
 | `outputs/road_facility_indicators.csv` |  Road lengths, nearest facility distances, facility counts and other accessibility indicators |
 | `outputs/road_facility_indicators.gpkg` | Road network with computed accessibility indicators |
 | `outputs/facility_reach_map.png` | Map showing health facility coverage and road accessibility |
-
 | `outputs/pipeline.log` | Pipeline execution records and analysis status |
 
 ## Findings
