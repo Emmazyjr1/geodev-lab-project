@@ -15,9 +15,9 @@ The pipeline runs across five stages to ingest, standardize, analyze, and summar
 
 ## How to run it
 1. Clone the repository and run `uv sync` to install the environment
-2. Put the input files in place (see `data-notes.md` (data_notes)[] for sources)
+2. Put the input files in place (see `data-notes.md` [data_notes](Month1/) for sources)
 3. From the repository root: `uv run month-03/week-14/my_pipeline.py`
-4. Check the `month-03/week-14/outputs/` (week-14)[month-03/week-14]folder for the generated CSV, GeoPackage, map and pipeline log.
+4. Check the `month-03/week-14/outputs/` [week-14](month-03/week-14)folder for the generated CSV, GeoPackage, map and pipeline log.
 
 ## Inputs
 | File | Source | Notes |
